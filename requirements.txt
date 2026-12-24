@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu ; platform_system == "Linux" and platform_machine == "x86_64"
+torch==2.8.0 ; platform_system != "Linux" or platform_machine != "x86_64"
+numpy==2.2.6
+Pillow==11.3.0
+transformers==4.49.0
+opencv-python-headless==4.13.0.92

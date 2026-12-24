@@ -1,0 +1,3 @@
+weights/* binary
+encoder/config.json -text
+preds.csv -text

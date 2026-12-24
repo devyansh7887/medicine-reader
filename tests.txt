@@ -1,0 +1,19 @@
+test_centers (test_reader.ReaderTests.test_centers) ... ok
+test_lexicon (test_reader.ReaderTests.test_lexicon) ... ok
+test_no_fallback_to_runner_up (test_reader.ReaderTests.test_no_fallback_to_runner_up) ... ok
+test_attacks (test_reward.RewardTests.test_attacks) ... ok
+test_case_and_spaces (test_reward.RewardTests.test_case_and_spaces) ... ok
+test_correct (test_reward.RewardTests.test_correct) ... ok
+test_dose (test_reward.RewardTests.test_dose) ... ok
+test_leaked_target_or_extra_action (test_reward.RewardTests.test_leaked_target_or_extra_action) ... ok
+test_no_retry (test_reward.RewardTests.test_no_retry) ... ok
+test_order (test_reward.RewardTests.test_order) ... ok
+test_punctuation (test_reward.RewardTests.test_punctuation) ... ok
+test_review (test_reward.RewardTests.test_review) ... ok
+test_suffix_loophole (test_reward.RewardTests.test_suffix_loophole) ... ok
+test_unseen_reference (test_reward.RewardTests.test_unseen_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.037s
+
+OK
